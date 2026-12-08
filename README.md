@@ -6,7 +6,7 @@
 | Проект | Что показывает | Инструменты |
 |---|---|---|
 | [Planka — аналитика продаж](https://github.com/ponomarevgleb-prog/planka-sales-analytics) | ETL, контроль качества данных, KPI, run-rate-прогноз, декомпозиция плана, анализ отклонений | Python, SQLite, Excel |
-| Оптимизация расстановки персонала *(скоро)* | Математическая оптимизация с ограничениями, прогноз потребности, бэктестинг | Python, OR-Tools |
+| [Оптимизация расстановки персонала](https://github.com/ponomarevgleb-prog/staff-scheduling-optimizer) | Математическая оптимизация с ограничениями, прогноз потребности, бэктестинг | Python, OR-Tools |
 | SQL + DataLens: анализ продаж *(в работе)* | SQL, оконные функции, BI-дашборд | PostgreSQL, DataLens |
 
 ### Навыки
